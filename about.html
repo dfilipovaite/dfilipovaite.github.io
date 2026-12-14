@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Diana Filipovaitė (Tamsos Saulė) – graphic designer, video editor and writer.">
+  <title>About me — Tamsos Saulė</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .about-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; }
+    .portrait { display: block; width: clamp(160px, 20vw, 340px); aspect-ratio: 4 / 5; object-fit: cover; }
+    @media (max-width: 700px) {
+      .about-head { flex-direction: column; align-items: flex-start; }
+      .portrait { width: 130px; }
+    }
+  </style>
+</head>
+<body data-page="about">
+
+  <main class="sub">
+    <p class="small">ABOUT ME</p>
+    <div class="about-head">
+      <div>
+        <h1 class="page-title">Diana<br>Filipovaitė</h1>
+        <p class="role">Graphic designer &amp; video editor · Vilnius</p>
+      </div>
+      <img class="portrait" src="images/diana.jpg" alt="Diana Filipovaitė" onerror="this.style.display='none'">
+    </div>
+
+    <div style="height:90px"></div>
+
+    <section class="cv-row">
+      <h2 class="cv-label">ABOUT</h2>
+      <p class="cv-intro">
+        I graduated with a bachelor's degree in audiovisual montage and directing, and I have experience as a graphic designer.
+        I write prose and run my own online blog. Cinema takes up a big part of my heart, along with writing, comics, music, cycling and reading.
+        I'm a nerd! I'm looking for a workplace that doesn't feel very different from home.
+      </p>
+    </section>
+
+    <section class="cv-row">
+      <h2 class="cv-label">EXPERIENCE</h2>
+      <div>
+        <div class="cv-item">
+          <h3>Freelance video editor</h3>
+          <p class="years">2019 — present</p>
+          <p>Currently editing reels for social media for a D&amp;D club.</p>
+        </div>
+        <div class="cv-item">
+          <h3>Camera operator + sound</h3>
+          <p class="years">2019</p>
+          <p>Advent calendar.</p>
+        </div>
+        <div class="cv-item">
+          <h3>Directing &amp; editing</h3>
+          <p class="years">2023</p>
+          <p>Studio "Filmų Kopa".</p>
+        </div>
+        <div class="cv-item">
+          <h3>Graphic designer, "Angelų takais" project</h3>
+          <p class="years">2025 — 2026</p>
+          <p>Social media posts, Google Ads, posters, TV screens, bookmarks, postcards and more.</p>
+        </div>
+        <div class="cv-item">
+          <h3>Website administrator</h3>
+          <p class="years">2025 — 2026</p>
+          <p>WordPress.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-row">
+      <h2 class="cv-label">SKILLS</h2>
+      <ul class="cv-list">
+        <li>Video editing (Adobe Premiere Pro)</li>
+        <li>Graphic design (Adobe Illustrator)</li>
+        <li>Layout (Adobe Photoshop)</li>
+        <li>Adding music and sound, cutting</li>
+        <li>3D footage editing</li>
+        <li>Scripts, shot planning</li>
+      </ul>
+    </section>
+
+    <section class="cv-row">
+      <h2 class="cv-label">EDUCATION</h2>
+      <div class="cv-item">
+        <h3>Vilnius College of Technologies and Design</h3>
+        <p class="years">Bachelor's degree · 2021 — 2024</p>
+      </div>
+    </section>
+
+    <section class="cv-row">
+      <h2 class="cv-label">VOLUNTEERING</h2>
+      <div>
+        <div class="cv-item">
+          <h3>Kino Pavasaris</h3>
+          <p class="years">2022 and 2023</p>
+        </div>
+        <div class="cv-item">
+          <h3>Comic Con</h3>
+          <p class="years">2022</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-row">
+      <h2 class="cv-label">CONTACT</h2>
+      <div class="cv-links">
+        <a href="mailto:f.lipovaite@gmail.com">f.lipovaite@gmail.com</a>
+        <a href="CV-Diana-Filipovaite.pdf" target="_blank" rel="noopener">download CV (PDF) ↓</a>
+        <a href="https://tamsossaule.wordpress.com/" target="_blank" rel="noopener">tamsossaule.wordpress.com ↗</a>
+        <a href="https://www.instagram.com/hepi.sun/" target="_blank" rel="noopener">instagram ↗</a>
+        <a href="https://www.tiktok.com/@fulgur.submersi" target="_blank" rel="noopener">tiktok ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

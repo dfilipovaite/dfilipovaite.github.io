@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apie Diana Filipovaitę (Tamsos Saulė) – grafikos dizainerę, video montuotoją ir rašytoją.">
+  <title>Apie mane — Tamsos Saulė</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .about-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; }
+    .portrait { display: block; width: clamp(160px, 20vw, 340px); aspect-ratio: 4 / 5; object-fit: cover; }
+    @media (max-width: 700px) {
+      .about-head { flex-direction: column; align-items: flex-start; }
+      .portrait { width: 130px; }
+    }
+  </style>
+</head>
+<body data-page="about">
+
+  <main class="sub">
+    <p class="small">APIE MANE</p>
+    <div class="about-head">
+      <div>
+        <h1 class="page-title">Diana<br>Filipovaitė</h1>
+        <p class="role">Grafikos dizainerė ir video montuotoja · Vilnius</p>
+      </div>
+      <img class="portrait" src="images/diana.jpg" alt="Diana Filipovaitė" onerror="this.style.display='none'">
+    </div>
+
+    <div style="height:90px"></div>
+
+    <section class="cv-row">
+      <h2 class="cv-label">APIE</h2>
+      <p class="cv-intro">
+        Baigiau audiovizualinio montažo režisūros bakalaurą, turiu patirties grafikos dizaino pozicijoje.
+        Rašau prozą, leidžiu savo internetinį tinklaraštį. Kinas mano širdyje užima labai didelę dalį, kaip ir rašymas, komiksai, muzika, važinėjimas dviračiu ir knygų skaitymas.
+        Esu nerdė! Ieškau darbo vietos, kuri smarkiai nesiskirtų nuo namų.
+      </p>
+    </section>
+
+    <section class="cv-row">
+      <h2 class="cv-label">PATIRTIS</h2>
+      <div>
+        <div class="cv-item">
+          <h3>Laisvai samdomas video montažas</h3>
+          <p class="years">2019 — dabar</p>
+          <p>Dabar prisijungiau prie DnD klubo reels montažo socialiniams tinklams.</p>
+        </div>
+        <div class="cv-item">
+          <h3>Operatorė + garsas</h3>
+          <p class="years">2019</p>
+          <p>Advento kalendorius.</p>
+        </div>
+        <div class="cv-item">
+          <h3>Režisūros montažas</h3>
+          <p class="years">2023</p>
+          <p>Studija „Filmų Kopa“.</p>
+        </div>
+        <div class="cv-item">
+          <h3>Grafikos dizainas „Angelų takais“ projekte</h3>
+          <p class="years">2025 — 2026</p>
+          <p>Socialinių tinklų postai, Google Ads, plakatai, TV ekranai, skirtukai, atvirukai ir t. t.</p>
+        </div>
+        <div class="cv-item">
+          <h3>Svetainės administratorė</h3>
+          <p class="years">2025 — 2026</p>
+          <p>WordPress.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-row">
+      <h2 class="cv-label">ĮGŪDŽIAI</h2>
+      <ul class="cv-list">
+        <li>Montažas (Adobe Premiere Pro)</li>
+        <li>Grafika (Adobe Illustrator)</li>
+        <li>Maketavimas (Adobe Photoshop)</li>
+        <li>Montažo muzikos ir garsų įdėjimas, karpymas</li>
+        <li>3D medžiagos montažas</li>
+        <li>Scenarijus, kadruotės</li>
+      </ul>
+    </section>
+
+    <section class="cv-row">
+      <h2 class="cv-label">IŠSILAVINIMAS</h2>
+      <div class="cv-item">
+        <h3>Vilniaus technologijų ir dizaino kolegija</h3>
+        <p class="years">Bakalauras · 2021 — 2024</p>
+      </div>
+    </section>
+
+    <section class="cv-row">
+      <h2 class="cv-label">SAVANORYSTĖS</h2>
+      <div>
+        <div class="cv-item">
+          <h3>Kino pavasaris</h3>
+          <p class="years">2022 ir 2023</p>
+        </div>
+        <div class="cv-item">
+          <h3>Comic Con</h3>
+          <p class="years">2022</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-row">
+      <h2 class="cv-label">KONTAKTAI</h2>
+      <div class="cv-links">
+        <a href="mailto:f.lipovaite@gmail.com">f.lipovaite@gmail.com</a>
+        <a href="CV-Diana-Filipovaite.pdf" target="_blank" rel="noopener">atsisiųsti CV (PDF) ↓</a>
+        <a href="https://tamsossaule.wordpress.com/" target="_blank" rel="noopener">tamsossaule.wordpress.com ↗</a>
+        <a href="https://www.instagram.com/hepi.sun/" target="_blank" rel="noopener">instagram ↗</a>
+        <a href="https://www.tiktok.com/@fulgur.submersi" target="_blank" rel="noopener">tiktok ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

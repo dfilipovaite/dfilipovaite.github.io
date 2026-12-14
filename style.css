@@ -1,0 +1,330 @@
+/* TAMSOS SAULE v7 */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #0a0a0a;
+  color: #e8e8e6;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.4;
+  overflow-x: hidden;
+  transition: background-color 0.6s ease, color 0.6s ease;
+}
+
+body.light { background: #d9d9d6; color: #111; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 120px; }
+
+a { color: inherit; text-decoration: none; }
+
+/* HEADER */
+.topbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px 2.5% 18px;
+  background: #0a0a0a;
+  color: #e8e8e6;
+  transition: background-color 0.6s ease, color 0.6s ease;
+}
+
+body.light .topbar { background: #d9d9d6; color: #111; }
+
+.logo { font-size: 17px; font-weight: 600; letter-spacing: -0.02em; }
+
+/* SAULE */
+.sun {
+  position: absolute;
+  left: 50%;
+  top: 40vh;
+  width: 38px;
+  transform: translateX(-50%);
+  overflow: visible;
+  pointer-events: none;
+}
+
+.ray {
+  transform-box: view-box;
+  transform-origin: 20px 20px;
+  animation: ray 4s ease-in-out infinite alternate;
+}
+
+@keyframes ray {
+  from { transform: scaleY(0.84); }
+  to   { transform: scaleY(1.16); }
+}
+
+.r1 { animation-duration: 3.6s; animation-delay: -0.4s; }
+.r2 { animation-duration: 5.1s; animation-delay: -2.1s; }
+.r3 { animation-duration: 4.3s; animation-delay: -1.2s; }
+.r4 { animation-duration: 5.8s; animation-delay: -3.3s; }
+.r5 { animation-duration: 3.9s; animation-delay: -0.9s; }
+.r6 { animation-duration: 4.9s; animation-delay: -2.6s; }
+.r7 { animation-duration: 5.4s; animation-delay: -1.7s; }
+.r8 { animation-duration: 4.1s; animation-delay: -3.0s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ray { animation: none; }
+}
+
+/* MENIU */
+.topbar nav { display: flex; gap: 48px; }
+
+.topbar nav div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12px;
+}
+
+.topbar nav span { font-size: 9px; opacity: 0.55; margin-bottom: 6px; }
+.topbar nav a:hover { opacity: 0.5; }
+
+/* BENDRI */
+.small {
+  font-size: 10px;
+  letter-spacing: 0.13em;
+  opacity: 0.55;
+  margin-bottom: 30px;
+}
+
+.giant {
+  font-size: clamp(70px, 20vw, 340px);
+  font-weight: 400;
+  letter-spacing: -0.06em;
+  line-height: 0.85;
+  white-space: nowrap;
+}
+
+.num { font-size: 12px; }
+
+/* 1. PRADZIA (pagrindinis puslapis) */
+.hero { position: relative; height: 100vh; }
+
+.tagline {
+  position: absolute;
+  left: 2.5%;
+  bottom: 20px;
+  font-size: 10px;
+}
+
+/* 2. PROJEKTAI (pagrindinis puslapis) */
+.work { padding: 120px 2.5% 140px; }
+.work .giant { margin-bottom: 80px; }
+
+.project {
+  display: grid;
+  grid-template-columns: 70px 1fr 120px 30px;
+  align-items: baseline;
+  gap: 15px;
+  padding: 34px 0;
+  border-top: 1px solid currentColor;
+  transition: padding 0.25s ease;
+}
+
+.project:last-child { border-bottom: 1px solid currentColor; }
+a.project:hover { padding-left: 14px; }
+
+.type { font-size: 12px; }
+
+.title {
+  font-size: clamp(40px, 8vw, 120px);
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.arrow { text-align: right; font-size: 20px; }
+
+/* 3. APIE (pagrindinis puslapis) */
+.about { padding: 140px 2.5%; }
+
+.about h2 {
+  font-size: clamp(32px, 5.5vw, 80px);
+  font-weight: 400;
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+  max-width: 1100px;
+}
+
+.more {
+  display: inline-block;
+  margin-top: 36px;
+  font-size: 14px;
+  border-bottom: 1px solid currentColor;
+}
+
+.more:hover { opacity: 0.5; }
+
+/* 4. KONTAKTAI (pagrindinis puslapis) */
+.contact {
+  min-height: 100vh;
+  padding: 120px 0 60px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ask {
+  text-align: center;
+  font-size: clamp(18px, 2.4vw, 32px);
+  letter-spacing: -0.03em;
+  margin-bottom: 60px;
+}
+
+.contact .giant {
+  font-size: clamp(70px, 24vw, 420px);
+  will-change: transform;
+}
+
+.mail {
+  align-self: center;
+  margin-top: 50px;
+  font-size: clamp(16px, 2vw, 26px);
+  border-bottom: 1px solid currentColor;
+}
+
+.mail:hover { opacity: 0.5; }
+
+/* FOOTER */
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 2.5%;
+  font-size: 11px;
+  border-top: 1px solid #222;
+}
+
+/* ANTRINIAI PUSLAPIAI (grafika, apie mane) */
+.sub { padding: 170px 2.5% 120px; }
+
+.page-title {
+  font-size: clamp(54px, 12vw, 200px);
+  font-weight: 400;
+  letter-spacing: -0.06em;
+  line-height: 0.9;
+}
+
+.role {
+  margin-top: 26px;
+  font-size: 14px;
+  opacity: 0.6;
+}
+
+/* GRAFIKA */
+.g-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin: 50px 0 20px;
+  font-size: 13px;
+}
+
+.g-index a:hover { opacity: 0.5; }
+
+.g-section { padding-top: 90px; }
+
+.g-head {
+  display: grid;
+  grid-template-columns: 70px 1fr 1fr;
+  align-items: baseline;
+  gap: 15px;
+  padding: 18px 0;
+  border-top: 1px solid currentColor;
+  margin-bottom: 30px;
+}
+
+.g-head h2 {
+  font-size: clamp(28px, 4.5vw, 64px);
+  font-weight: 400;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+
+.g-head p { font-size: 12px; opacity: 0.6; }
+
+.g-grid { columns: 260px; column-gap: 16px; }
+
+.g-item {
+  display: block;
+  width: 100%;
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+  break-inside: avoid;
+}
+
+.g-item img { display: block; width: 100%; height: auto; }
+
+.g-empty {
+  font-size: 13px;
+  opacity: 0.45;
+  padding: 40px 0;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5vh 5vw;
+  background: rgba(10, 10, 10, 0.96);
+  cursor: zoom-out;
+}
+
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 100%; max-height: 80vh; object-fit: contain; }
+.lightbox p { margin-top: 14px; font-size: 12px; color: #e8e8e6; }
+
+/* APIE MANE (CV) */
+.cv-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  padding: 44px 0;
+  border-top: 1px solid currentColor;
+}
+
+.cv-label { font-size: 11px; letter-spacing: 0.13em; opacity: 0.6; }
+
+.cv-intro {
+  font-size: clamp(22px, 2.6vw, 38px);
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  max-width: 900px;
+}
+
+.cv-item { padding-bottom: 28px; }
+.cv-item h3 { font-size: clamp(20px, 2.2vw, 30px); font-weight: 400; letter-spacing: -0.03em; }
+.cv-item .years { font-size: 12px; opacity: 0.6; margin: 4px 0 6px; }
+.cv-item p { font-size: 14px; opacity: 0.85; max-width: 560px; }
+
+.cv-list { list-style: none; }
+.cv-list li { padding: 8px 0; font-size: 15px; border-bottom: 1px solid rgba(232, 232, 230, 0.15); }
+.cv-list li:first-child { padding-top: 0; }
+
+.cv-links { display: flex; flex-direction: column; gap: 8px; font-size: 18px; }
+.cv-links a { width: fit-content; border-bottom: 1px solid currentColor; }
+.cv-links a:hover { opacity: 0.5; }
+
+/* TELEFONAS */
+@media (max-width: 700px) {
+  html { scroll-padding-top: 200px; }
+  .sun { display: none; }
+  .topbar { flex-direction: column; gap: 18px; }
+  .topbar nav { gap: 22px; flex-wrap: wrap; }
+  .project { grid-template-columns: 30px 1fr 20px; }
+  .type { display: none; }
+  .sub { padding-top: 220px; }
+  .g-head { grid-template-columns: 30px 1fr; }
+  .g-head p { grid-column: 2; }
+  .cv-row { grid-template-columns: 1fr; gap: 16px; }
+}
+/* END */
